@@ -1,0 +1,1786 @@
+{
+ "package": "ncaa-college-athlete-rosters-2025-26",
+ "version": "2.1.3",
+ "built": "2026-12-24",
+ "n_files": 303,
+ "total_bytes": 586813967,
+ "rows_consolidated": 513449,
+ "files": [
+  {
+   "path": "CITATION.cff",
+   "bytes": 1052,
+   "sha256": "f9d8738517f64942f2703ca602b22167b0c5e8bcd8acc85801642c4df3a06be0"
+  },
+  {
+   "path": "DATASHEET.md",
+   "bytes": 26582,
+   "sha256": "175c773da4d837d03d91227d84ba50e6657440cfdf40f23360ac27a9acabd1b0"
+  },
+  {
+   "path": "DISCLOSURE_RISK.md",
+   "bytes": 15260,
+   "sha256": "aba660782f47602a2fb40b0ab5a712fab25f382b134453182ff6ff41f950109a"
+  },
+  {
+   "path": "ETHICS_REVIEW.md",
+   "bytes": 20766,
+   "sha256": "6d1d60d797eece1e153abb77d73e47cb589179dfbe31e141f8bbd9b08771650a"
+  },
+  {
+   "path": "LEGAL_NOTES.md",
+   "bytes": 14060,
+   "sha256": "0cf010f15973db9ed4f81ba8fc4aa5c06a93cd4287a7e1c0997d0325c109738e"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 8493,
+   "sha256": "f1e1efe5b1895b77d8549bec4dfbd81d892404c6d4c5c82190f15a5ddd64e018"
+  },
+  {
+   "path": "OFFICIAL_COMPARISON.md",
+   "bytes": 5507,
+   "sha256": "09a76f776d5d7a40d0a360d7b4920648d07c0da347213f4c78edbf0daad964b0"
+  },
+  {
+   "path": "OPT_OUT.md",
+   "bytes": 4058,
+   "sha256": "de4b3dd7376ea316944530b36fac89731660bc3b006b2b50a06b8e507ce4f6f5"
+  },
+  {
+   "path": "README.md",
+   "bytes": 33231,
+   "sha256": "86a1668eb07b3d4bb44fa744369d364ae6ed5c00c3d428ec92e42b45ac1d4be1"
+  },
+  {
+   "path": "RELEASE_NOTES.md",
+   "bytes": 41320,
+   "sha256": "07850418c695fb12527da7b5efa634056606f852611a5a7bd6e83742e264e521"
+  },
+  {
+   "path": "by_sport/README.md",
+   "bytes": 3227,
+   "sha256": "8de90640adce8be64d33bec185cb1001d658ef8c3244beab15a279201fbc0da9"
+  },
+  {
+   "path": "by_sport/acro_tumbling/CODEBOOK.md",
+   "bytes": 1575,
+   "sha256": "48b57fd2bd19136bc473392c37d4630f3e0e60956d6bc71431841e3d67718897"
+  },
+  {
+   "path": "by_sport/acro_tumbling/all.csv",
+   "bytes": 273800,
+   "rows": 1098,
+   "sha256": "1c99950e8a53ec4b9de571e0ba9768e4d420a8df7cca1c769f52f276b20ce23d"
+  },
+  {
+   "path": "by_sport/acro_tumbling/all.parquet",
+   "bytes": 82872,
+   "rows": 1098,
+   "sha256": "c62aa24cf6756b8058ce8867958e53ecc42f9a81e69c18080b55dd4dd1d74840"
+  },
+  {
+   "path": "by_sport/acro_tumbling/women/all.csv",
+   "bytes": 273800,
+   "rows": 1098,
+   "sha256": "1c99950e8a53ec4b9de571e0ba9768e4d420a8df7cca1c769f52f276b20ce23d"
+  },
+  {
+   "path": "by_sport/acro_tumbling/women/d1.csv",
+   "bytes": 93398,
+   "rows": 382,
+   "sha256": "a4ad01f5cf908a514b2f11d3ec9fc2f19d31fe3496ec8c91320d12fb5138abb4"
+  },
+  {
+   "path": "by_sport/acro_tumbling/women/d2.csv",
+   "bytes": 144561,
+   "rows": 565,
+   "sha256": "a8aceac601561bac91765a577e0898a9a1bdb4e282c5bc1905847b525409dfcb"
+  },
+  {
+   "path": "by_sport/acro_tumbling/women/d3.csv",
+   "bytes": 36333,
+   "rows": 151,
+   "sha256": "26b039757e536ccb1c0031e660d01f66a527f218884def0fc94bcac1fb34e483"
+  },
+  {
+   "path": "by_sport/baseball/CODEBOOK.md",
+   "bytes": 3577,
+   "sha256": "ba3c47786558bcb4860eb99c96f64d48bc7a90a2b5bc2682312dfbf55c6da4ad"
+  },
+  {
+   "path": "by_sport/baseball/all.csv",
+   "bytes": 8791316,
+   "rows": 38029,
+   "sha256": "3fc6b8579ca4e4168c2a9e456bc6cb0f729d576ef6365e8083c10aee9ad72438"
+  },
+  {
+   "path": "by_sport/baseball/all.parquet",
+   "bytes": 1641203,
+   "rows": 38029,
+   "sha256": "41403abc881635b5fdec8068cd3bfd9e91bee2520420d6905352ef32856db22b"
+  },
+  {
+   "path": "by_sport/baseball/men/all.csv",
+   "bytes": 8791316,
+   "rows": 38029,
+   "sha256": "3fc6b8579ca4e4168c2a9e456bc6cb0f729d576ef6365e8083c10aee9ad72438"
+  },
+  {
+   "path": "by_sport/baseball/men/d1.csv",
+   "bytes": 2596004,
+   "rows": 11667,
+   "sha256": "a819bf18ce8a70d568fb8ed45bf8b7d2b58d5c86173f65431c19161806c96456"
+  },
+  {
+   "path": "by_sport/baseball/men/d2.csv",
+   "bytes": 2516070,
+   "rows": 10698,
+   "sha256": "2c92e51577753ec7ccc50e6a24b57fa74653e9662d9bbca1b23b261905ef6e64"
+  },
+  {
+   "path": "by_sport/baseball/men/d3.csv",
+   "bytes": 3679734,
+   "rows": 15664,
+   "sha256": "019d65823ab4467ed331e558352ef7c8591f5c3b6e7bc534ad7dabcb1db68c11"
+  },
+  {
+   "path": "by_sport/baseball/stats.csv",
+   "bytes": 1988542,
+   "rows": 27470,
+   "sha256": "1451ac17a56e645ff7a4f703f301ca4ffaf431e80f8a6b6546c7ee0a7f0dac63"
+  },
+  {
+   "path": "by_sport/baseball/stats.parquet",
+   "bytes": 981504,
+   "rows": 27470,
+   "sha256": "abff8cb459f4419a52570c5287a42f5d50e2bf45363aceef2afbdc1592315bc3"
+  },
+  {
+   "path": "by_sport/basketball/CODEBOOK.md",
+   "bytes": 3388,
+   "sha256": "d6adaaaa04f91bb8076186459a79f3adac6b3d0d357def08738e79f56b93b1eb"
+  },
+  {
+   "path": "by_sport/basketball/all.csv",
+   "bytes": 8003869,
+   "rows": 32861,
+   "sha256": "4a604702da7ee64aea842ef10d49ffdbfccc3a86e691a9c674013d4fbf15823a"
+  },
+  {
+   "path": "by_sport/basketball/all.parquet",
+   "bytes": 1582282,
+   "rows": 32861,
+   "sha256": "48a741eb0a61a2310743aba6e0a5c34a4a105d2b747835baa6b753b4e61ac7dd"
+  },
+  {
+   "path": "by_sport/basketball/men/all.csv",
+   "bytes": 4210868,
+   "rows": 17432,
+   "sha256": "43e048ef9c5ea25752ed0baf1da79977d1ecde9cde2045b91e5c2ef8857fa89d"
+  },
+  {
+   "path": "by_sport/basketball/men/d1.csv",
+   "bytes": 1278862,
+   "rows": 5543,
+   "sha256": "927a5d118cfb76f770ce7127af68d84430a8d538a1bb7585f15972033eafc845"
+  },
+  {
+   "path": "by_sport/basketball/men/d2.csv",
+   "bytes": 1174632,
+   "rows": 4727,
+   "sha256": "f6d1829ab76c0ec2f150e5d871c83999f66b1097c68c6044e73a2992b9bd6b53"
+  },
+  {
+   "path": "by_sport/basketball/men/d3.csv",
+   "bytes": 1757866,
+   "rows": 7162,
+   "sha256": "52a745844e5c461fd61237a60b595f8e519766a6aeac6a8160990fbc9f3a7e9f"
+  },
+  {
+   "path": "by_sport/basketball/stats.csv",
+   "bytes": 2239117,
+   "rows": 27359,
+   "sha256": "f0442377cf3886bfca54662cfb88b7f9fd1c201949b75eea2293a863b95c38ec"
+  },
+  {
+   "path": "by_sport/basketball/stats.parquet",
+   "bytes": 1219264,
+   "rows": 27359,
+   "sha256": "bda9f33e30c63e197f9798c380508dd98a1bcb65b0260e96bd082c0dd3ad23dc"
+  },
+  {
+   "path": "by_sport/basketball/women/all.csv",
+   "bytes": 3793247,
+   "rows": 15429,
+   "sha256": "1f5cf8f9288d8d54ba574d0f51db5ff01c524c5d53ba2b84a37a7eb2a4c9e6d8"
+  },
+  {
+   "path": "by_sport/basketball/women/d1.csv",
+   "bytes": 1165433,
+   "rows": 4957,
+   "sha256": "e9aaaf1871c99b6b04479e52ca5fe622eee10861ab95d28a58f90706169263b4"
+  },
+  {
+   "path": "by_sport/basketball/women/d2.csv",
+   "bytes": 1078439,
+   "rows": 4270,
+   "sha256": "ff2c2ca4f2aef887b15f85e96e08a1c527220988a842e59a3739b022383f3e1c"
+  },
+  {
+   "path": "by_sport/basketball/women/d3.csv",
+   "bytes": 1549867,
+   "rows": 6202,
+   "sha256": "d3bf8d1d59251aa627e1f62aad25ea22064596dda4c3318488d19ad717284c1d"
+  },
+  {
+   "path": "by_sport/beach_volleyball/CODEBOOK.md",
+   "bytes": 1512,
+   "sha256": "2f55aa4efc68a7d5eaa7570278dc9ab932eaa1787d56924de875a1c90e226384"
+  },
+  {
+   "path": "by_sport/beach_volleyball/all.csv",
+   "bytes": 419342,
+   "rows": 1680,
+   "sha256": "6331aed09a2d13249d3ebc8e79323b055755669c8dd0774be1bbb141fdf82384"
+  },
+  {
+   "path": "by_sport/beach_volleyball/all.parquet",
+   "bytes": 112770,
+   "rows": 1680,
+   "sha256": "5e750ad5961cf3fa7429e6fe4f3d45db5734131c24f251ea016a4a8a7f4d2083"
+  },
+  {
+   "path": "by_sport/beach_volleyball/women/all.csv",
+   "bytes": 419342,
+   "rows": 1680,
+   "sha256": "6331aed09a2d13249d3ebc8e79323b055755669c8dd0774be1bbb141fdf82384"
+  },
+  {
+   "path": "by_sport/beach_volleyball/women/d1.csv",
+   "bytes": 285199,
+   "rows": 1153,
+   "sha256": "39c3569edd53c4d861d1d86aa599a8211289d3dd4542f08feee3aa38aa66e442"
+  },
+  {
+   "path": "by_sport/beach_volleyball/women/d2.csv",
+   "bytes": 90349,
+   "rows": 352,
+   "sha256": "8d683ac1ef15ab9005c34f669de23427dd94957dc1fadb3ef6801d6eb66314f7"
+  },
+  {
+   "path": "by_sport/beach_volleyball/women/d3.csv",
+   "bytes": 44286,
+   "rows": 175,
+   "sha256": "044258ef95c2d4c91dff8d1583e7dc2c138683faed6f5db3a362786c6b9298cb"
+  },
+  {
+   "path": "by_sport/bowling/CODEBOOK.md",
+   "bytes": 1503,
+   "sha256": "87fa98385f19aa3804275cd0cf9982c0f6fce1c2251dda62d58ea3946160c29d"
+  },
+  {
+   "path": "by_sport/bowling/all.csv",
+   "bytes": 189675,
+   "rows": 792,
+   "sha256": "b1e5ebed5cd0ad3cf2c18ac33ee984bdb3cc79acce433e9134b20f9c1eeb9688"
+  },
+  {
+   "path": "by_sport/bowling/all.parquet",
+   "bytes": 65984,
+   "rows": 792,
+   "sha256": "8ca48170eb65165655c2fd3f92a7c03a4db2f6ab4e6d1747dffeff71cdc5c776"
+  },
+  {
+   "path": "by_sport/bowling/women/all.csv",
+   "bytes": 189675,
+   "rows": 792,
+   "sha256": "b1e5ebed5cd0ad3cf2c18ac33ee984bdb3cc79acce433e9134b20f9c1eeb9688"
+  },
+  {
+   "path": "by_sport/bowling/women/d1.csv",
+   "bytes": 77395,
+   "rows": 330,
+   "sha256": "87c2445f720dd3a431c80c3ce4cc86b8dee14ecf81fcb39fe342e614bc28b96b"
+  },
+  {
+   "path": "by_sport/bowling/women/d2.csv",
+   "bytes": 76495,
+   "rows": 315,
+   "sha256": "13052016abed626a47bcaee755c912fcb2664cc4d561a8e043469ce8fcc4b982"
+  },
+  {
+   "path": "by_sport/bowling/women/d3.csv",
+   "bytes": 36277,
+   "rows": 147,
+   "sha256": "bb7029484030758d63593a027fea11ca8ce868ba0878af2a8d0186c4b734732d"
+  },
+  {
+   "path": "by_sport/cross_country/CODEBOOK.md",
+   "bytes": 1732,
+   "sha256": "4ba480ee044d9d65329982c23f09462a1df9faec8f275b3853077e9074df04e5"
+  },
+  {
+   "path": "by_sport/cross_country/all.csv",
+   "bytes": 6800349,
+   "rows": 28146,
+   "sha256": "386f8a547957cbc3bf05ed02fa76cff9fbbbcd3270ddcf7de915bda299f88beb"
+  },
+  {
+   "path": "by_sport/cross_country/all.parquet",
+   "bytes": 1325925,
+   "rows": 28146,
+   "sha256": "5eb8e5393c896cb1eaeaec0e3e35f8acea61a788240bd35191abe3f68c8bc0cc"
+  },
+  {
+   "path": "by_sport/cross_country/men/all.csv",
+   "bytes": 3394362,
+   "rows": 14145,
+   "sha256": "f122f15137040bfeff51de6a8030f38bd304cd673fde8f886a8fc7bda67423f0"
+  },
+  {
+   "path": "by_sport/cross_country/men/d1.csv",
+   "bytes": 1063424,
+   "rows": 4682,
+   "sha256": "a26a0dab72b8f50ee4091460b95c1a01cd42d4328f33f5121b6ae64af1a71a5b"
+  },
+  {
+   "path": "by_sport/cross_country/men/d2.csv",
+   "bytes": 943522,
+   "rows": 3805,
+   "sha256": "b5b8a555b18d1f033c22d9dfe4ed232844b1e0ba34cc4bd3d173113151bd17bd"
+  },
+  {
+   "path": "by_sport/cross_country/men/d3.csv",
+   "bytes": 1387908,
+   "rows": 5658,
+   "sha256": "de316d48b0cda6e713889a07b209dc24547a6d8ae6cff523374a967c5b21fed2"
+  },
+  {
+   "path": "by_sport/cross_country/women/all.csv",
+   "bytes": 3406233,
+   "rows": 14001,
+   "sha256": "dd7fb8a96dc1fb2b23818fa0deae6bf06edb7f604b56d6624a586b672d3b00a9"
+  },
+  {
+   "path": "by_sport/cross_country/women/d1.csv",
+   "bytes": 1237891,
+   "rows": 5351,
+   "sha256": "473bd87b367eb051f6f2ea1e0dc95a10c682e52034e1943cfad146b428b879fa"
+  },
+  {
+   "path": "by_sport/cross_country/women/d2.csv",
+   "bytes": 891619,
+   "rows": 3537,
+   "sha256": "b8fd1288562b321c22eadb1c0f68d4cfa69072c0c7bbe3cc6f2cd40637d8f5cf"
+  },
+  {
+   "path": "by_sport/cross_country/women/d3.csv",
+   "bytes": 1277215,
+   "rows": 5113,
+   "sha256": "e9250cb701d7007059ae3b003c60f950ea798e8d623fc5efa97401628e4125ae"
+  },
+  {
+   "path": "by_sport/equestrian/CODEBOOK.md",
+   "bytes": 1607,
+   "sha256": "cdf7bfb34af63bc85766dfbc1e0a62e9743c009370dfe0c86b833b1a5c9c7f55"
+  },
+  {
+   "path": "by_sport/equestrian/all.csv",
+   "bytes": 241920,
+   "rows": 1017,
+   "sha256": "ab8337ed2923372f568b93c06e30047be8de78ab0c27168cfb48dfddefa8c39d"
+  },
+  {
+   "path": "by_sport/equestrian/all.parquet",
+   "bytes": 77533,
+   "rows": 1017,
+   "sha256": "944a22de1945548cc37d172f8ca767f9370a66a0365581f874f4bb1528a636fb"
+  },
+  {
+   "path": "by_sport/equestrian/women/all.csv",
+   "bytes": 241920,
+   "rows": 1017,
+   "sha256": "ab8337ed2923372f568b93c06e30047be8de78ab0c27168cfb48dfddefa8c39d"
+  },
+  {
+   "path": "by_sport/equestrian/women/d1.csv",
+   "bytes": 160535,
+   "rows": 677,
+   "sha256": "3b96925cf13f301e52efcd550955c08788cc954980c77ec862d059802e4722be"
+  },
+  {
+   "path": "by_sport/equestrian/women/d2.csv",
+   "bytes": 14909,
+   "rows": 61,
+   "sha256": "a806f3d356cc08bc78ca365a1af72c473addd6806f31a7da73fdacc77c2f5fe4"
+  },
+  {
+   "path": "by_sport/equestrian/women/d3.csv",
+   "bytes": 66968,
+   "rows": 279,
+   "sha256": "de391b1b1fcdcbfade1cc616ed1e0415394da554f5ff0569bb2daf0fdf2195a4"
+  },
+  {
+   "path": "by_sport/fencing/CODEBOOK.md",
+   "bytes": 1646,
+   "sha256": "1a83391737f4d45206d617fea71ab88c7cf64b6a076b168badf3ba26ce23478d"
+  },
+  {
+   "path": "by_sport/fencing/all.csv",
+   "bytes": 277175,
+   "rows": 1209,
+   "sha256": "7280794edef44db0be57d58720f87b6c7b0a8c205196e51aabb9431b2f63f84a"
+  },
+  {
+   "path": "by_sport/fencing/all.parquet",
+   "bytes": 83753,
+   "rows": 1209,
+   "sha256": "3ce9decf06012da497128caa9f4a63aeb7acd22c8007be91c487eb95bc709a98"
+  },
+  {
+   "path": "by_sport/fencing/men/all.csv",
+   "bytes": 131096,
+   "rows": 573,
+   "sha256": "04830096deba2a2f77eeba1434b9351bcf8d578409459987ba8d6f6ad0c98678"
+  },
+  {
+   "path": "by_sport/fencing/men/d1.csv",
+   "bytes": 72617,
+   "rows": 326,
+   "sha256": "c0b0e429f29dc49cae4a04ab2dcee6b172f5065295063e24ec980b62db96ca36"
+  },
+  {
+   "path": "by_sport/fencing/men/d2.csv",
+   "bytes": 5765,
+   "rows": 20,
+   "sha256": "cf2958735cc2d17c998fefc07059809a240fb8ca13a194afb8b7e377e1e47041"
+  },
+  {
+   "path": "by_sport/fencing/men/d3.csv",
+   "bytes": 53206,
+   "rows": 227,
+   "sha256": "02bc932b2c98e5265c7dff28c90e5707abca0c6e0c20a9eb690994f1037bcf9f"
+  },
+  {
+   "path": "by_sport/fencing/women/all.csv",
+   "bytes": 146325,
+   "rows": 636,
+   "sha256": "70675c3e80882068c245f4c27ac7bcf6e85dddd341b2890cc1e28a4ed152b174"
+  },
+  {
+   "path": "by_sport/fencing/women/d1.csv",
+   "bytes": 88439,
+   "rows": 391,
+   "sha256": "5b1778f539eab1b979779a31171dc8a44933cb09d3a8f737e2a120dbff0f9f26"
+  },
+  {
+   "path": "by_sport/fencing/women/d2.csv",
+   "bytes": 2822,
+   "rows": 9,
+   "sha256": "6d1e99cfeb3bd219c5f5c7963faaf74ed5b67162bd1a43b66067106e9852b270"
+  },
+  {
+   "path": "by_sport/fencing/women/d3.csv",
+   "bytes": 55556,
+   "rows": 236,
+   "sha256": "09bf7d9ae91bd99bec72b033a9e4dd9e7bc7451918c368e60d58f8063415e288"
+  },
+  {
+   "path": "by_sport/field_hockey/CODEBOOK.md",
+   "bytes": 3210,
+   "sha256": "ec15e69b8249ff6d6274b487e30eb529e4a045bc7724778c15820c5520c979b7"
+  },
+  {
+   "path": "by_sport/field_hockey/all.csv",
+   "bytes": 1512506,
+   "rows": 6275,
+   "sha256": "ec1ed7d5efe8e92c6f019c97cc84dcaa3a21fd7e1689e44e3d2a65ef8ea2aac3"
+  },
+  {
+   "path": "by_sport/field_hockey/all.parquet",
+   "bytes": 313887,
+   "rows": 6275,
+   "sha256": "0bd62f8374007eb4f321743499efa5b41f1bc059991a8746b6642aeaa2d4aa99"
+  },
+  {
+   "path": "by_sport/field_hockey/stats.csv",
+   "bytes": 347714,
+   "rows": 5439,
+   "sha256": "b36e98f67b2f1671e38a2e291adea24d7ea489d576eeea0d97def13d24c96516"
+  },
+  {
+   "path": "by_sport/field_hockey/stats.parquet",
+   "bytes": 200795,
+   "rows": 5439,
+   "sha256": "cc0cdafd8fd966d87e6e74b0d242be4eb3010210529b3789f9ec05be67985571"
+  },
+  {
+   "path": "by_sport/field_hockey/women/all.csv",
+   "bytes": 1512506,
+   "rows": 6275,
+   "sha256": "ec1ed7d5efe8e92c6f019c97cc84dcaa3a21fd7e1689e44e3d2a65ef8ea2aac3"
+  },
+  {
+   "path": "by_sport/field_hockey/women/d1.csv",
+   "bytes": 463477,
+   "rows": 1967,
+   "sha256": "39731b38c34c9b5b15a97019c821ae149a5220d4bd379c14f6d5cb09855afe60"
+  },
+  {
+   "path": "by_sport/field_hockey/women/d2.csv",
+   "bytes": 192191,
+   "rows": 788,
+   "sha256": "1b9ca7e3657d81f163ed0ae89097ca564d44c58e0b90827d52c889a301fbadea"
+  },
+  {
+   "path": "by_sport/field_hockey/women/d3.csv",
+   "bytes": 857330,
+   "rows": 3520,
+   "sha256": "d904616d95ea5091503a17be8818eaabcb540cd6ae07ced3bf0e1692fc260cad"
+  },
+  {
+   "path": "by_sport/football/CODEBOOK.md",
+   "bytes": 3244,
+   "sha256": "dd1333b4fed7db147b5fd68a281ff154e2894b8cf21a40c526812bb75171b73a"
+  },
+  {
+   "path": "by_sport/football/all.csv",
+   "bytes": 16390534,
+   "rows": 72477,
+   "sha256": "0788f93ddf6df27d6b335b13552566ba1d844ec63cb73e97015032d423c77655"
+  },
+  {
+   "path": "by_sport/football/all.parquet",
+   "bytes": 2837851,
+   "rows": 72477,
+   "sha256": "57dde973c9259f3282409003e722ce62451ad0a6971b50315f49a287ef3d40a6"
+  },
+  {
+   "path": "by_sport/football/men/all.csv",
+   "bytes": 16390534,
+   "rows": 72477,
+   "sha256": "0788f93ddf6df27d6b335b13552566ba1d844ec63cb73e97015032d423c77655"
+  },
+  {
+   "path": "by_sport/football/men/d1.csv",
+   "bytes": 6342114,
+   "rows": 28888,
+   "sha256": "f5f76fca3f2150c9bb56b1ae96862ad62d13abd946d1509ba6677dc5a8b2357e"
+  },
+  {
+   "path": "by_sport/football/men/d2.csv",
+   "bytes": 4232911,
+   "rows": 18176,
+   "sha256": "122fc5a32df97f429992cb69c5f11e68de46349887bd5122eed04a2c382d6892"
+  },
+  {
+   "path": "by_sport/football/men/d3.csv",
+   "bytes": 5816001,
+   "rows": 25413,
+   "sha256": "d16c3e52ceb335fb90fc58df4890bfb5a5cb0bbd78a92f71c8f27e6d6e7a81a8"
+  },
+  {
+   "path": "by_sport/football/stats.csv",
+   "bytes": 2159317,
+   "rows": 34982,
+   "sha256": "3a2168fd39e333192dde039747b1497a68bfa7c3513b8fdbaefb9ac589a6d8f7"
+  },
+  {
+   "path": "by_sport/football/stats.parquet",
+   "bytes": 1043431,
+   "rows": 34982,
+   "sha256": "4ab2afd73ec3890353fcd60e295cf0a662b280dd159363d98a6d5c73fbddc343"
+  },
+  {
+   "path": "by_sport/golf/CODEBOOK.md",
+   "bytes": 1661,
+   "sha256": "227810bf903be2bce8a518185f3c9e8292c5a53e2f10e0b5605c0a1b640c0d01"
+  },
+  {
+   "path": "by_sport/golf/all.csv",
+   "bytes": 3123459,
+   "rows": 13585,
+   "sha256": "4f72564d954dd483416f31adc93e00ed39044a6c373a0a5a72f92a40eea44d3e"
+  },
+  {
+   "path": "by_sport/golf/all.parquet",
+   "bytes": 749225,
+   "rows": 13585,
+   "sha256": "0beab8673fd5d9d2ba54c373359b14d4e70fa58fc2964f24049632e10985fc34"
+  },
+  {
+   "path": "by_sport/golf/men/all.csv",
+   "bytes": 1852900,
+   "rows": 8116,
+   "sha256": "d5e4de0fc42dca4ebe21bf840e2e69806244ce6368080a751f4a24334545bbcb"
+  },
+  {
+   "path": "by_sport/golf/men/d1.csv",
+   "bytes": 595732,
+   "rows": 2710,
+   "sha256": "f421c883824547fc263b1ee67924aaa15fdd7df2e12f3ca22ae00916fe1d5af1"
+  },
+  {
+   "path": "by_sport/golf/men/d2.csv",
+   "bytes": 504833,
+   "rows": 2156,
+   "sha256": "07899963451a831ab89e51696dc8fad8d58031b5eb8d6265b964acf94cb45325"
+  },
+  {
+   "path": "by_sport/golf/men/d3.csv",
+   "bytes": 752827,
+   "rows": 3250,
+   "sha256": "ef11d103024d0717bb9b48a55af1902787a67677c16e6ee3d23c9de13c062c46"
+  },
+  {
+   "path": "by_sport/golf/women/all.csv",
+   "bytes": 1270805,
+   "rows": 5469,
+   "sha256": "9eadd2392a8f9ebe0fe283cb9020902af459b0dafc956f45e8455b1d2b546583"
+  },
+  {
+   "path": "by_sport/golf/women/d1.csv",
+   "bytes": 498050,
+   "rows": 2211,
+   "sha256": "4daea86a17e591a489ac91cc5164d1bb1e44f4cc30a2c14934dd619605a1e22e"
+  },
+  {
+   "path": "by_sport/golf/women/d2.csv",
+   "bytes": 337747,
+   "rows": 1416,
+   "sha256": "c5197cf39096b7dd8f19212b3b127458e2ab8607a570f31a1319e76a35d4e2cc"
+  },
+  {
+   "path": "by_sport/golf/women/d3.csv",
+   "bytes": 435500,
+   "rows": 1842,
+   "sha256": "435b177489025a12007e928f538f4623ae5ded5672ba69493ac424b07dade580"
+  },
+  {
+   "path": "by_sport/gymnastics/CODEBOOK.md",
+   "bytes": 1700,
+   "sha256": "92c6fc032c9ee124243eccd84b27b2661ae61d2e269833482b181c563d8d5af3"
+  },
+  {
+   "path": "by_sport/gymnastics/all.csv",
+   "bytes": 506696,
+   "rows": 2032,
+   "sha256": "ca2d91c60416406ce6652e22d72eeb7936af65973997a83083f756f718d5131d"
+  },
+  {
+   "path": "by_sport/gymnastics/all.parquet",
+   "bytes": 133691,
+   "rows": 2032,
+   "sha256": "8e54b8d98bb7c6b8d42c64d16bd8be6c7bfb8586430a9f302d65e1a3e33effa7"
+  },
+  {
+   "path": "by_sport/gymnastics/men/all.csv",
+   "bytes": 78423,
+   "rows": 314,
+   "sha256": "f95f305c28fc6e8ffd22d17494fea6e53a781e008c901699aadebd2bea96f53c"
+  },
+  {
+   "path": "by_sport/gymnastics/men/d1.csv",
+   "bytes": 56111,
+   "rows": 233,
+   "sha256": "0900a54eaa95ace66cf1be96c1058fa3b4e66bff3760984f225bfc019a0755e5"
+  },
+  {
+   "path": "by_sport/gymnastics/men/d3.csv",
+   "bytes": 22558,
+   "rows": 81,
+   "sha256": "799372fc0f8c38a8b10b9fb9566fb34f07721ef6bcdde688a27dda50f9397331"
+  },
+  {
+   "path": "by_sport/gymnastics/women/all.csv",
+   "bytes": 428519,
+   "rows": 1718,
+   "sha256": "d7bcb069ea3a77a82de2b6595da2136e21afe83cdb6ad9e3d770b2f0b6debbbe"
+  },
+  {
+   "path": "by_sport/gymnastics/women/d1.csv",
+   "bytes": 287583,
+   "rows": 1187,
+   "sha256": "05a34444f7c2bc1f342b48696e039d002a712febaf66f272f7d5193e743c2647"
+  },
+  {
+   "path": "by_sport/gymnastics/women/d2.csv",
+   "bytes": 24460,
+   "rows": 97,
+   "sha256": "58bd38b3123fe21f6d5a88ebf49390e31f91d913267e9c436dc600a39f585340"
+  },
+  {
+   "path": "by_sport/gymnastics/women/d3.csv",
+   "bytes": 116968,
+   "rows": 434,
+   "sha256": "6002031323fe69962840f29e57d8e3c0fedee6abf5f6cb79d22acd28dfdc412b"
+  },
+  {
+   "path": "by_sport/ice_hockey/CODEBOOK.md",
+   "bytes": 3275,
+   "sha256": "cf633090d457ad8964c0c740e0b3afb594d57e87bdb6668f27c06949d32e2178"
+  },
+  {
+   "path": "by_sport/ice_hockey/all.csv",
+   "bytes": 1902011,
+   "rows": 7524,
+   "sha256": "83cfa6443a54541ab274274c3706e2183bfb38c99acde8b9dc5511847a6c0738"
+  },
+  {
+   "path": "by_sport/ice_hockey/all.parquet",
+   "bytes": 373123,
+   "rows": 7524,
+   "sha256": "3643d666bd9fb8f538aab17936f5dedd88bd6f78faf17ceaad5d30fb468899b3"
+  },
+  {
+   "path": "by_sport/ice_hockey/men/all.csv",
+   "bytes": 1126501,
+   "rows": 4474,
+   "sha256": "dcb1059b47939eb2bd76d3cbd44963b9ba4d0920f066c3ff3c82ff19e9b4d1fd"
+  },
+  {
+   "path": "by_sport/ice_hockey/men/d1.csv",
+   "bytes": 433717,
+   "rows": 1747,
+   "sha256": "acbc04be4e9f0a734b16ddcfe4e70ea820cfee6b95b14a531e399f0d7de8a76a"
+  },
+  {
+   "path": "by_sport/ice_hockey/men/d2.csv",
+   "bytes": 45025,
+   "rows": 179,
+   "sha256": "6631e07d3611b3fc08d55327d677822217f6657df87499e26fb869844da8d1b4"
+  },
+  {
+   "path": "by_sport/ice_hockey/men/d3.csv",
+   "bytes": 648251,
+   "rows": 2548,
+   "sha256": "e9305902572b8cb87aa97d30445c852fd8da7e3506a8b3ce0b08e645ab61223f"
+  },
+  {
+   "path": "by_sport/ice_hockey/stats.csv",
+   "bytes": 313127,
+   "rows": 6345,
+   "sha256": "ac4ac35a1610306cd66a6bb7aa17a4a45fb59c9c4b41ba9eeeca859550d1a6cd"
+  },
+  {
+   "path": "by_sport/ice_hockey/stats.parquet",
+   "bytes": 210295,
+   "rows": 6345,
+   "sha256": "589347c1f583017d687d5b96b4dc41d6a1c1d703f976a2c9db9a93b1078c817c"
+  },
+  {
+   "path": "by_sport/ice_hockey/women/all.csv",
+   "bytes": 775756,
+   "rows": 3050,
+   "sha256": "b604cf34e39d3742786b9bdcff5911ceab680ea41fa00d78d061e3d20922a2f7"
+  },
+  {
+   "path": "by_sport/ice_hockey/women/d1.csv",
+   "bytes": 244251,
+   "rows": 986,
+   "sha256": "268ddfefaec1221949146f01e9d8e672af59566473032c741a0d33c7d5c645dc"
+  },
+  {
+   "path": "by_sport/ice_hockey/women/d2.csv",
+   "bytes": 31724,
+   "rows": 124,
+   "sha256": "cac72dd5981274609913d2d176c4e0877e554397048957df5b9f7123575493c1"
+  },
+  {
+   "path": "by_sport/ice_hockey/women/d3.csv",
+   "bytes": 500273,
+   "rows": 1940,
+   "sha256": "6b64ef700ac9be1f8313f1dc25382eee19658fddefa594daec4f58bd186ef17e"
+  },
+  {
+   "path": "by_sport/lacrosse/CODEBOOK.md",
+   "bytes": 3414,
+   "sha256": "1bd2b4ccfbdd12e7c6331e7a10a8d5cc1d84e28351031b6597b42de20370b335"
+  },
+  {
+   "path": "by_sport/lacrosse/all.csv",
+   "bytes": 6904702,
+   "rows": 29167,
+   "sha256": "84488108857f15588ebb294c11b70a8d1dc3d513ab365fe5052d57037e8a20f8"
+  },
+  {
+   "path": "by_sport/lacrosse/all.parquet",
+   "bytes": 1203250,
+   "rows": 29167,
+   "sha256": "9064f71c16ff2da2dff9a1266692feaef5e5859554a64bb62a54757ae41883f7"
+  },
+  {
+   "path": "by_sport/lacrosse/men/all.csv",
+   "bytes": 3713271,
+   "rows": 15813,
+   "sha256": "bad0c027593008e4c70f5581492c4c3e532f69d9188a9fdc349cad09d980f82b"
+  },
+  {
+   "path": "by_sport/lacrosse/men/d1.csv",
+   "bytes": 870042,
+   "rows": 3832,
+   "sha256": "8d513d1790dd69416dc5cfed4c8c05c2cfd901189c949d021c2836477e23b0f1"
+  },
+  {
+   "path": "by_sport/lacrosse/men/d2.csv",
+   "bytes": 800554,
+   "rows": 3392,
+   "sha256": "e3accd1e6ff672e80f9f96a8712c64480376179921c4101faa5b84c67baada5b"
+  },
+  {
+   "path": "by_sport/lacrosse/men/d3.csv",
+   "bytes": 2043167,
+   "rows": 8589,
+   "sha256": "c011d6e1a3df5ca80d3ef41ff44f615123abc24bf7c866a2a2689946a7d21bd1"
+  },
+  {
+   "path": "by_sport/lacrosse/stats.csv",
+   "bytes": 1657402,
+   "rows": 24789,
+   "sha256": "c7210541553013f2165f30050aeab04f5a63c6b383b1d95892606f98da1a51c4"
+  },
+  {
+   "path": "by_sport/lacrosse/stats.parquet",
+   "bytes": 839120,
+   "rows": 24789,
+   "sha256": "cd59f2758f090513665d13e41542b8b150395d084b4661bc49c69d37da7b0ea2"
+  },
+  {
+   "path": "by_sport/lacrosse/women/all.csv",
+   "bytes": 3191677,
+   "rows": 13354,
+   "sha256": "8cd6319472c8a803077cdc1b96371fa2f60470025f366fa3cbee26d28c1c1364"
+  },
+  {
+   "path": "by_sport/lacrosse/women/d1.csv",
+   "bytes": 1053515,
+   "rows": 4533,
+   "sha256": "6d368278de517569ae1b1364b95597338a728828572b32a638f518306faf1ae3"
+  },
+  {
+   "path": "by_sport/lacrosse/women/d2.csv",
+   "bytes": 698529,
+   "rows": 2892,
+   "sha256": "7f6cfb33afc3c2934125c6f0525e7452cdca53187414d1758db2ca7b062d1907"
+  },
+  {
+   "path": "by_sport/lacrosse/women/d3.csv",
+   "bytes": 1440125,
+   "rows": 5929,
+   "sha256": "b2a8a4f1d86b91b94ae5fbedb7bd9c4c3e776a9073421c26a3cd35bbe25cbc92"
+  },
+  {
+   "path": "by_sport/rowing/CODEBOOK.md",
+   "bytes": 1677,
+   "sha256": "1d6f12adb5b9edd2a2c0bf910ec8c5484f89099d6dbc905e0586abe6c3a63c05"
+  },
+  {
+   "path": "by_sport/rowing/all.csv",
+   "bytes": 1305135,
+   "rows": 5671,
+   "sha256": "eb154024e25282c0d57c9df418a2c68e32f9fc182676bcca342707b47fea05f0"
+  },
+  {
+   "path": "by_sport/rowing/all.parquet",
+   "bytes": 297411,
+   "rows": 5671,
+   "sha256": "b3e22cde91ba6fe5859f17bc9d7f2dc2f2eef8528564d429e009bd5a559df7cc"
+  },
+  {
+   "path": "by_sport/rowing/women/all.csv",
+   "bytes": 1305135,
+   "rows": 5671,
+   "sha256": "eb154024e25282c0d57c9df418a2c68e32f9fc182676bcca342707b47fea05f0"
+  },
+  {
+   "path": "by_sport/rowing/women/d1.csv",
+   "bytes": 984464,
+   "rows": 4354,
+   "sha256": "1939e73a354027d972bf74e9e66cc663325446cddff525d34ce5ca256fc92404"
+  },
+  {
+   "path": "by_sport/rowing/women/d2.csv",
+   "bytes": 51756,
+   "rows": 207,
+   "sha256": "30b6c1f35267cebd56b1eac590bf770fa3d301c1bdeef9cec39be710cdcc0d03"
+  },
+  {
+   "path": "by_sport/rowing/women/d3.csv",
+   "bytes": 269407,
+   "rows": 1110,
+   "sha256": "be92d9000cc01d0b0822b0a350cd60640b60c90d8440659572a687ecf8f51065"
+  },
+  {
+   "path": "by_sport/rugby/CODEBOOK.md",
+   "bytes": 1546,
+   "sha256": "a31d862be73989690b44e4baa0786bb73c2e406f47827497ea295b74b1997d24"
+  },
+  {
+   "path": "by_sport/rugby/all.csv",
+   "bytes": 189590,
+   "rows": 823,
+   "sha256": "8236a280c07b5189d14351d3e0861cdbe8f24cb7966024ba3bb355039cc662a9"
+  },
+  {
+   "path": "by_sport/rugby/all.parquet",
+   "bytes": 67884,
+   "rows": 823,
+   "sha256": "db5399a1aa2101e8845a9c7272fb2bfa382e91dd6295fe6ed36e94fe1c4d4a93"
+  },
+  {
+   "path": "by_sport/rugby/women/all.csv",
+   "bytes": 189590,
+   "rows": 823,
+   "sha256": "8236a280c07b5189d14351d3e0861cdbe8f24cb7966024ba3bb355039cc662a9"
+  },
+  {
+   "path": "by_sport/rugby/women/d1.csv",
+   "bytes": 107003,
+   "rows": 465,
+   "sha256": "52192f1aa47426608667d2ea12f06523f4bec80b5157154cd74a3e13a29e8679"
+  },
+  {
+   "path": "by_sport/rugby/women/d2.csv",
+   "bytes": 44503,
+   "rows": 189,
+   "sha256": "a3537e605baa3df3b6a90a2192a76d567c8d6141d62238258b483a749f589786"
+  },
+  {
+   "path": "by_sport/rugby/women/d3.csv",
+   "bytes": 38576,
+   "rows": 169,
+   "sha256": "3ff31e531dd3034e1db995207ba80f41e30f929f461760801b26ca3971726a7d"
+  },
+  {
+   "path": "by_sport/skiing/CODEBOOK.md",
+   "bytes": 1854,
+   "sha256": "7523ba5a4cc41b70e46cb4c76b66ba281422ce1ded04ca0987fddbe6430569d1"
+  },
+  {
+   "path": "by_sport/skiing/all.csv",
+   "bytes": 114972,
+   "rows": 499,
+   "sha256": "2e0469abc88104816dec7b2472082703b30863edfb398953b71581b5e3ba8cdc"
+  },
+  {
+   "path": "by_sport/skiing/all.parquet",
+   "bytes": 44938,
+   "rows": 499,
+   "sha256": "f07718fecde0a9b805ed9daadfa07a0ae2c4b934689fb6e0d040a6dff69d39b0"
+  },
+  {
+   "path": "by_sport/skiing/men/all.csv",
+   "bytes": 57905,
+   "rows": 251,
+   "sha256": "cbdac84fbf512cc2bc0908f4beada0ccabb3e9712d5aee3b0906f043fc176e89"
+  },
+  {
+   "path": "by_sport/skiing/men/d1.csv",
+   "bytes": 19311,
+   "rows": 87,
+   "sha256": "f6d46dc501cda29d7d5570e95f01fe429fcf18972b77b48bdb780b64edb33b10"
+  },
+  {
+   "path": "by_sport/skiing/men/d2.csv",
+   "bytes": 9869,
+   "rows": 39,
+   "sha256": "0d9f4f76e663c7c915f16cf4eb0c67ecb717843f6714c1099e9ea242947f1ecb"
+  },
+  {
+   "path": "by_sport/skiing/men/d3.csv",
+   "bytes": 29217,
+   "rows": 125,
+   "sha256": "1b057d313b4156b00035edd353b94d8fba3420842cef172232a752c5fe5074c4"
+  },
+  {
+   "path": "by_sport/skiing/women/all.csv",
+   "bytes": 57313,
+   "rows": 248,
+   "sha256": "17515af3b8df56e2f01c7de2dc22e6b7b4fd026f9c1be552b830943dc64bf3a4"
+  },
+  {
+   "path": "by_sport/skiing/women/d1.csv",
+   "bytes": 21701,
+   "rows": 97,
+   "sha256": "d97f5c544a7e78f80c2dffc98e51b6a93e2a282eb91b0515dd0199d7148ad20f"
+  },
+  {
+   "path": "by_sport/skiing/women/d2.csv",
+   "bytes": 9736,
+   "rows": 38,
+   "sha256": "69d8221321c9e8815ea0b9968fd1a5ac8021ed68fd0c2f1d4270c31f67d218ff"
+  },
+  {
+   "path": "by_sport/skiing/women/d3.csv",
+   "bytes": 26368,
+   "rows": 113,
+   "sha256": "b161100e5cfc8c54fa37287c209c29ac7a1efda52bc115628eaa468c080f3c27"
+  },
+  {
+   "path": "by_sport/soccer/CODEBOOK.md",
+   "bytes": 3318,
+   "sha256": "9d90f348d6111f52154fdf434580f983979e1b3a9e18d310f6edc212e4674f35"
+  },
+  {
+   "path": "by_sport/soccer/all.csv",
+   "bytes": 12916186,
+   "rows": 54427,
+   "sha256": "49e787f13b1e4e1ab3ed9ae43548549dcde32ef28cda6444fa1fbb62e1e86608"
+  },
+  {
+   "path": "by_sport/soccer/all.parquet",
+   "bytes": 2433622,
+   "rows": 54427,
+   "sha256": "e81294edd87b655a2528be44d8e01063bd6c896338a319404104cee52889349f"
+  },
+  {
+   "path": "by_sport/soccer/men/all.csv",
+   "bytes": 6147898,
+   "rows": 26027,
+   "sha256": "8f4876155e805b5cac374d412ddcacbdb370bff8cc476bae7c8f0cb108b6e9bb"
+  },
+  {
+   "path": "by_sport/soccer/men/d1.csv",
+   "bytes": 1403747,
+   "rows": 6168,
+   "sha256": "44a8d1ab65310d78fcc797e1f801de92a8b000d1464579c5158ccb6ba8012f71"
+  },
+  {
+   "path": "by_sport/soccer/men/d2.csv",
+   "bytes": 1683817,
+   "rows": 7041,
+   "sha256": "e7538d8e606e656f3f4602f33951fbafc78314a496fd4a4853c408278abee42c"
+  },
+  {
+   "path": "by_sport/soccer/men/d3.csv",
+   "bytes": 3060826,
+   "rows": 12818,
+   "sha256": "16aa78cc73e970c0139b23d4dd75dfeaf68fea96d1cc8f6e9f75b5ea894fe55f"
+  },
+  {
+   "path": "by_sport/soccer/stats.csv",
+   "bytes": 2855620,
+   "rows": 42759,
+   "sha256": "4b6f057237705bb6962a6f2f7733999b4ffbdcaf3b5f2ef8aecc75b711b96d76"
+  },
+  {
+   "path": "by_sport/soccer/stats.parquet",
+   "bytes": 1389280,
+   "rows": 42759,
+   "sha256": "fc54555a6c23b3f051f777d64e6f5bb5208734487cac7f641edc29f707738a72"
+  },
+  {
+   "path": "by_sport/soccer/women/all.csv",
+   "bytes": 6768534,
+   "rows": 28400,
+   "sha256": "ac1fd019bd082983b568ef663c3b31aa771d9789fa701d7461d6ea91dc15763a"
+  },
+  {
+   "path": "by_sport/soccer/women/d1.csv",
+   "bytes": 2198548,
+   "rows": 9552,
+   "sha256": "0c0602e61cffa67cee203cc9f9377f41847c1822fad5d8f011cf3eade14c08e9"
+  },
+  {
+   "path": "by_sport/soccer/women/d2.csv",
+   "bytes": 1856271,
+   "rows": 7617,
+   "sha256": "11e842358695b06ac00009b38f4d7863026217055788bac025c82fa7e1464433"
+  },
+  {
+   "path": "by_sport/soccer/women/d3.csv",
+   "bytes": 2714207,
+   "rows": 11231,
+   "sha256": "07bc6583f26158bfae6a465d3f569e4222b87c4010e3f855e3bb9a249465ecbb"
+  },
+  {
+   "path": "by_sport/softball/CODEBOOK.md",
+   "bytes": 3578,
+   "sha256": "e3db952b644f4e7c21912cd1b863e568cdc1699a084f41e698c8d5794751a96a"
+  },
+  {
+   "path": "by_sport/softball/all.csv",
+   "bytes": 4805170,
+   "rows": 20650,
+   "sha256": "07cf7a1a2cf0923315c22ac595db3ed97fb73b0b2d642c976d420633634a7b32"
+  },
+  {
+   "path": "by_sport/softball/all.parquet",
+   "bytes": 997600,
+   "rows": 20650,
+   "sha256": "3210d3df4b52a4bb10c1ea0f7269b4f053e80a312ef1a81364a17d52a49b90c1"
+  },
+  {
+   "path": "by_sport/softball/stats.csv",
+   "bytes": 1329083,
+   "rows": 17160,
+   "sha256": "8be0ee7120134729d25033ce2116061ce32389a2cff7f7251b860fd9060a0535"
+  },
+  {
+   "path": "by_sport/softball/stats.parquet",
+   "bytes": 685207,
+   "rows": 17160,
+   "sha256": "045a206c7a42a3341564a834f2132b7f717196a6ccd0e026ae269920b8e073c8"
+  },
+  {
+   "path": "by_sport/softball/women/all.csv",
+   "bytes": 4805170,
+   "rows": 20650,
+   "sha256": "07cf7a1a2cf0923315c22ac595db3ed97fb73b0b2d642c976d420633634a7b32"
+  },
+  {
+   "path": "by_sport/softball/women/d1.csv",
+   "bytes": 1544231,
+   "rows": 6904,
+   "sha256": "f5b80aac8ec375515324bc6802a989c4983388ed8647b85924ca27fca9652955"
+  },
+  {
+   "path": "by_sport/softball/women/d2.csv",
+   "bytes": 1377232,
+   "rows": 5806,
+   "sha256": "e4a7973369f9d1ca009b8e98132aa75c63a09087d229fa90649a07a7134873f3"
+  },
+  {
+   "path": "by_sport/softball/women/d3.csv",
+   "bytes": 1884199,
+   "rows": 7940,
+   "sha256": "7b6a80124b7a5f28b2397bdc1559f68a81004a58cb1dcd6e6ad4279464b7e676"
+  },
+  {
+   "path": "by_sport/stunt/CODEBOOK.md",
+   "bytes": 1498,
+   "sha256": "9bd4fb9789656d890225653d9e820894b73bec30e2a90b09fe97585cba146aa6"
+  },
+  {
+   "path": "by_sport/stunt/all.csv",
+   "bytes": 224498,
+   "rows": 1026,
+   "sha256": "3ba69f630e0d6bbdecab1a8f3b8d255d6bfff23b5a3b53429f2a70866f9c33f0"
+  },
+  {
+   "path": "by_sport/stunt/all.parquet",
+   "bytes": 72056,
+   "rows": 1026,
+   "sha256": "65b7e517b3228c6822c9526735a6630fac615325160d110d3014e5ed9146f722"
+  },
+  {
+   "path": "by_sport/stunt/women/all.csv",
+   "bytes": 224498,
+   "rows": 1026,
+   "sha256": "3ba69f630e0d6bbdecab1a8f3b8d255d6bfff23b5a3b53429f2a70866f9c33f0"
+  },
+  {
+   "path": "by_sport/stunt/women/d1.csv",
+   "bytes": 55406,
+   "rows": 256,
+   "sha256": "de1980eca04c7f2475a560d98102d954f23b3807623601769ef5083b166d57f5"
+  },
+  {
+   "path": "by_sport/stunt/women/d2.csv",
+   "bytes": 127926,
+   "rows": 580,
+   "sha256": "d2afd6027d09b44d71dff60e3b4fe986e437795d1f55007ca3cb65c3b0943695"
+  },
+  {
+   "path": "by_sport/stunt/women/d3.csv",
+   "bytes": 41658,
+   "rows": 190,
+   "sha256": "b4beb526cf245132dbfcc9781ff48ac8ac4dcc86d7e9e27f2f4b474196d2fbb7"
+  },
+  {
+   "path": "by_sport/swimming/CODEBOOK.md",
+   "bytes": 1806,
+   "sha256": "19ddd1a76b976ef0bcc00781619a40a96d5d6181f21a0a605261d64ef6dfd3ef"
+  },
+  {
+   "path": "by_sport/swimming/all.csv",
+   "bytes": 5242394,
+   "rows": 20783,
+   "sha256": "263a22f618861da191b49d2509cf12b163d2e931f74640651f651669c8a68baf"
+  },
+  {
+   "path": "by_sport/swimming/all.parquet",
+   "bytes": 1034098,
+   "rows": 20783,
+   "sha256": "eb45a6a8a5491f9bee51f80e65e869978562cbaf58443e89f9d39c6612f302b0"
+  },
+  {
+   "path": "by_sport/swimming/men/all.csv",
+   "bytes": 2278771,
+   "rows": 9115,
+   "sha256": "c9f9162c2ef8df526d2dec03b2852361c5d47dd2ac9aed3cc21664b3ab00240e"
+  },
+  {
+   "path": "by_sport/swimming/men/d1.csv",
+   "bytes": 846445,
+   "rows": 3533,
+   "sha256": "32e50c46fed4099b28d50117caf6fc8a6ebfbb3e59fc3e2860c6454d801b4b4e"
+  },
+  {
+   "path": "by_sport/swimming/men/d2.csv",
+   "bytes": 392853,
+   "rows": 1529,
+   "sha256": "58a78713792812f4593689f0241f522b0da9416325d31e2dbd8795b1f061a90f"
+  },
+  {
+   "path": "by_sport/swimming/men/d3.csv",
+   "bytes": 1039965,
+   "rows": 4053,
+   "sha256": "b9b2ce945e6d80ae4515f15c44397fccc7c05eb0f2016c1790827f5947cbe0df"
+  },
+  {
+   "path": "by_sport/swimming/women/all.csv",
+   "bytes": 2963869,
+   "rows": 11668,
+   "sha256": "916e36fc1468c25cb9fa0cfaab1910ed77327d0f1c074edcd02c31384d9d16a4"
+  },
+  {
+   "path": "by_sport/swimming/women/d1.csv",
+   "bytes": 1281934,
+   "rows": 5250,
+   "sha256": "fe778b4fffd2e55fa8d6a4674573d499b2eb57c80010ab93d143165a465a1664"
+  },
+  {
+   "path": "by_sport/swimming/women/d2.csv",
+   "bytes": 490280,
+   "rows": 1852,
+   "sha256": "bb824c9bdf0296ef5e75501e321b2efd618600312f85ef8a3dcac6108573f2eb"
+  },
+  {
+   "path": "by_sport/swimming/women/d3.csv",
+   "bytes": 1192147,
+   "rows": 4566,
+   "sha256": "7114d8b78b577a00ec82fee7a60355e730325065cc06dfc2a3f904e179dd1c68"
+  },
+  {
+   "path": "by_sport/tennis/CODEBOOK.md",
+   "bytes": 1751,
+   "sha256": "962a540379304b0abe28b946ea7f7506b21a7e9ddbe3d5b303d887932eb76b4c"
+  },
+  {
+   "path": "by_sport/tennis/all.csv",
+   "bytes": 3327843,
+   "rows": 14114,
+   "sha256": "f8dee69daaa476b3f3c1ea672b1349d43474b92959276168ea9cb49a4db9122a"
+  },
+  {
+   "path": "by_sport/tennis/all.parquet",
+   "bytes": 802457,
+   "rows": 14114,
+   "sha256": "a2d71f7faadb62ec14d371bd3fa7dacbb3ede1a0db390c23a065f1657e058c84"
+  },
+  {
+   "path": "by_sport/tennis/men/all.csv",
+   "bytes": 1609479,
+   "rows": 6881,
+   "sha256": "1c8843ecaf9d557549791b2717fd21371b53abef7cf50785aff0c208d8bbaab9"
+  },
+  {
+   "path": "by_sport/tennis/men/d1.csv",
+   "bytes": 491091,
+   "rows": 2179,
+   "sha256": "0c1352a747494a375a707a85d15e4132cce309f88860b94f662edee44f9de930"
+  },
+  {
+   "path": "by_sport/tennis/men/d2.csv",
+   "bytes": 337601,
+   "rows": 1425,
+   "sha256": "63272dec0f24671f6540e2496ed5549bce78da385ff20bb63255de907a826346"
+  },
+  {
+   "path": "by_sport/tennis/men/d3.csv",
+   "bytes": 781279,
+   "rows": 3277,
+   "sha256": "393b45d9c68884788c90de5e762c1443eaa00bc577983502fff58236cd0c9ec9"
+  },
+  {
+   "path": "by_sport/tennis/women/all.csv",
+   "bytes": 1718610,
+   "rows": 7233,
+   "sha256": "c2d55b4543187587d3ba7bf413b748fdefbc3cb50af758e56de024b13da1bd21"
+  },
+  {
+   "path": "by_sport/tennis/women/d1.csv",
+   "bytes": 604322,
+   "rows": 2629,
+   "sha256": "15ea7e200638036295e09d780817a4f7ca47e9b7dfc142bfd1a626edf0e094d7"
+  },
+  {
+   "path": "by_sport/tennis/women/d2.csv",
+   "bytes": 375298,
+   "rows": 1544,
+   "sha256": "1a10073904c3d3502eabc3e3dc9026b95155fccfaa163f3bbc6ca3f233b29de5"
+  },
+  {
+   "path": "by_sport/tennis/women/d3.csv",
+   "bytes": 739482,
+   "rows": 3060,
+   "sha256": "97434e15e17e3c5a9b8c90059eae7f08bba40cde18605072fdd1f45c3621a4d7"
+  },
+  {
+   "path": "by_sport/track_indoor/CODEBOOK.md",
+   "bytes": 2097,
+   "sha256": "fc57374fb5a2075b73ffa2ee4c238a39f30c47b90839a6f1d08bec152ab05206"
+  },
+  {
+   "path": "by_sport/track_indoor/all.csv",
+   "bytes": 15200986,
+   "rows": 60716,
+   "sha256": "fb9711d9df8f5f0790dd10d70e4b0c2ec20353ac082d2c04b86d94391e0a2532"
+  },
+  {
+   "path": "by_sport/track_indoor/all.parquet",
+   "bytes": 2617739,
+   "rows": 60716,
+   "sha256": "fed0bbd0a6b5c244c285c92a4d6293557dbac0763b08c6d1aff0bf0e374dff39"
+  },
+  {
+   "path": "by_sport/track_indoor/men/all.csv",
+   "bytes": 7646696,
+   "rows": 30732,
+   "sha256": "f61d89c252054d40b7e4df32b17527bf7af6d92dfc6e4a2a18494555fb87a7c2"
+  },
+  {
+   "path": "by_sport/track_indoor/men/d1.csv",
+   "bytes": 2614427,
+   "rows": 11009,
+   "sha256": "ba0fef62891732a6f3402fa649df8e66589c3ab2a5af53d06e7b4a623d3da0b2"
+  },
+  {
+   "path": "by_sport/track_indoor/men/d2.csv",
+   "bytes": 1921523,
+   "rows": 7514,
+   "sha256": "93900ca2db47d852004078d05605847fac2c88e76762d6fb47057ae02bffeef1"
+  },
+  {
+   "path": "by_sport/track_indoor/men/d3.csv",
+   "bytes": 3111238,
+   "rows": 12209,
+   "sha256": "e033b65e01977992c8b8f8654ce9bb80f048ed781f8fe037d58b5142c3ea9504"
+  },
+  {
+   "path": "by_sport/track_indoor/women/all.csv",
+   "bytes": 7554536,
+   "rows": 29984,
+   "sha256": "61ac41f628704f72dd0787b779b06057829088653659ec6f81279c689e7b0b52"
+  },
+  {
+   "path": "by_sport/track_indoor/women/d1.csv",
+   "bytes": 3264581,
+   "rows": 13514,
+   "sha256": "d6a16494e0e5e68dff0709f1de2e0c9620294e627df75660861eccdcb1e874f4"
+  },
+  {
+   "path": "by_sport/track_indoor/women/d2.csv",
+   "bytes": 1714945,
+   "rows": 6550,
+   "sha256": "a970236833f4303365e19d7223c0977221bccd007597349f6d98427e74a801a9"
+  },
+  {
+   "path": "by_sport/track_indoor/women/d3.csv",
+   "bytes": 2575502,
+   "rows": 9920,
+   "sha256": "19bf07b39f230c091de21a09c8a626212d9184dbf6ba1b090de3c166a5d061a5"
+  },
+  {
+   "path": "by_sport/track_outdoor/CODEBOOK.md",
+   "bytes": 2098,
+   "sha256": "4d42f1be6a1fd6e5cf145b5c7bffe666c383f521d3fa1ea12ccf503f6f71fbc9"
+  },
+  {
+   "path": "by_sport/track_outdoor/all.csv",
+   "bytes": 16118522,
+   "rows": 64128,
+   "sha256": "6081f55b11ac0c5fa71e9b318a41197928c8d2976c19144400497ac3e402a6c3"
+  },
+  {
+   "path": "by_sport/track_outdoor/all.parquet",
+   "bytes": 2743479,
+   "rows": 64128,
+   "sha256": "1133805081570fba24c79283e7929b7eede0afc266fd038b6cc809aef5f2a9f3"
+  },
+  {
+   "path": "by_sport/track_outdoor/men/all.csv",
+   "bytes": 8208421,
+   "rows": 32873,
+   "sha256": "eb3c060d2d0a90f386ac63e8f26e69f5bf1999ae5ba1a338b2b2cc9bcde96f25"
+  },
+  {
+   "path": "by_sport/track_outdoor/men/d1.csv",
+   "bytes": 2788989,
+   "rows": 11702,
+   "sha256": "50b5a77ab68808eedb10f1af2b84287013e7c6c32a6c6167f4de2d7aeceea5ce"
+  },
+  {
+   "path": "by_sport/track_outdoor/men/d2.csv",
+   "bytes": 2190514,
+   "rows": 8540,
+   "sha256": "a7d385d1d7ae642c625e1fff4a1008b991cd08e77691168230632d1f76103957"
+  },
+  {
+   "path": "by_sport/track_outdoor/men/d3.csv",
+   "bytes": 3229410,
+   "rows": 12631,
+   "sha256": "96cbc416d393ace3e838cff9cbc5b03fb6f14c8552360a9f3e48e0d4eaf0f772"
+  },
+  {
+   "path": "by_sport/track_outdoor/women/all.csv",
+   "bytes": 7910347,
+   "rows": 31255,
+   "sha256": "8ac760e3de6750f0d3af0885b4447d130b5788bfc6e87ba15e03e5542a0b2eb0"
+  },
+  {
+   "path": "by_sport/track_outdoor/women/d1.csv",
+   "bytes": 3301566,
+   "rows": 13613,
+   "sha256": "8c688182939d350a8e0b74737aba44511eb36e4a967d144f47a30c12420d8898"
+  },
+  {
+   "path": "by_sport/track_outdoor/women/d2.csv",
+   "bytes": 1920611,
+   "rows": 7320,
+   "sha256": "f447ba7ab7ebb64784e6437d051042d5d7b80ad12537e9c0d791e7b572c7395d"
+  },
+  {
+   "path": "by_sport/track_outdoor/women/d3.csv",
+   "bytes": 2688662,
+   "rows": 10322,
+   "sha256": "93f6ea7308b1b28496cd91f9011550bd5d6ddfe73154d1a182ad7d487f6cab72"
+  },
+  {
+   "path": "by_sport/triathlon/CODEBOOK.md",
+   "bytes": 1504,
+   "sha256": "712e9e08bd60c52e365a929952d6cfc984449d7c9cb6065595a049da597639b1"
+  },
+  {
+   "path": "by_sport/triathlon/all.csv",
+   "bytes": 72395,
+   "rows": 315,
+   "sha256": "b5153c32f488e0441f49ff457cccfb016eb74be7f06ae2ae1f6150d0924af271"
+  },
+  {
+   "path": "by_sport/triathlon/all.parquet",
+   "bytes": 36709,
+   "rows": 315,
+   "sha256": "0dac618fe989a2e3b033fd8189c4036c9c5c83b9bf4f67babcd8902da66187c4"
+  },
+  {
+   "path": "by_sport/triathlon/women/all.csv",
+   "bytes": 72395,
+   "rows": 315,
+   "sha256": "b5153c32f488e0441f49ff457cccfb016eb74be7f06ae2ae1f6150d0924af271"
+  },
+  {
+   "path": "by_sport/triathlon/women/d1.csv",
+   "bytes": 30923,
+   "rows": 137,
+   "sha256": "0ade46862cf19e15ba22f07d7095c64d54b8cccdcdfd5d64159e43327943dc6c"
+  },
+  {
+   "path": "by_sport/triathlon/women/d2.csv",
+   "bytes": 23853,
+   "rows": 97,
+   "sha256": "125e5122bd128b7554620373f1fc276592b660043051ccf55a27ef14e1a74108"
+  },
+  {
+   "path": "by_sport/triathlon/women/d3.csv",
+   "bytes": 18111,
+   "rows": 81,
+   "sha256": "f813c35c91fa99a227a9e0becde6052881ceb29a00745b416519a0441088aa5e"
+  },
+  {
+   "path": "by_sport/volleyball/CODEBOOK.md",
+   "bytes": 2986,
+   "sha256": "3aba948b1b5fd3cb93ca442a860eeb5c923649b9a97857a8c70483f185efe2b6"
+  },
+  {
+   "path": "by_sport/volleyball/all.csv",
+   "bytes": 5299439,
+   "rows": 21341,
+   "sha256": "971b29d1cff1ef582f3049bb78aab32b69fc3923644a44999536660872f29eeb"
+  },
+  {
+   "path": "by_sport/volleyball/all.parquet",
+   "bytes": 1067456,
+   "rows": 21341,
+   "sha256": "44aff43c30f09c045d6151fd180ef2c2289440cc01cb459fff7293f6db4dadc6"
+  },
+  {
+   "path": "by_sport/volleyball/men/all.csv",
+   "bytes": 802440,
+   "rows": 3264,
+   "sha256": "523ec8da84fa79b81625c07ba3976587d912181d248530290f8bd4c82ce0284e"
+  },
+  {
+   "path": "by_sport/volleyball/men/d1.csv",
+   "bytes": 134792,
+   "rows": 561,
+   "sha256": "ce88fa10adf910173074ba97b88e6a02d1dd4312f0dc5c46952d8bd9d37eee46"
+  },
+  {
+   "path": "by_sport/volleyball/men/d2.csv",
+   "bytes": 156943,
+   "rows": 639,
+   "sha256": "c5df68fac6adcb42d582c6f484db430511b04c0abd0545ad3e91fda5edbb99f0"
+  },
+  {
+   "path": "by_sport/volleyball/men/d3.csv",
+   "bytes": 511197,
+   "rows": 2064,
+   "sha256": "5c65a047393525697842a936f4a3e332b74c882dec5b2e781a48923917917a53"
+  },
+  {
+   "path": "by_sport/volleyball/stats.csv",
+   "bytes": 1353482,
+   "rows": 17767,
+   "sha256": "b434f57b07f15ae8e82dbdc6af57c8d42c7374b543ed7c8e12b615eb8d66787f"
+  },
+  {
+   "path": "by_sport/volleyball/stats.parquet",
+   "bytes": 751189,
+   "rows": 17767,
+   "sha256": "59a4dfead39e82f08285b886468d6d8df95505c0f571ae1ec08facac6a088086"
+  },
+  {
+   "path": "by_sport/volleyball/women/all.csv",
+   "bytes": 4497245,
+   "rows": 18077,
+   "sha256": "9c81330f0ed6f7c3e261c6ac931d898ae04b82ee33ab9da273f715f7142e64c9"
+  },
+  {
+   "path": "by_sport/volleyball/women/d1.csv",
+   "bytes": 1388645,
+   "rows": 5758,
+   "sha256": "a06ca880ecbae3384edbe241b86fcf822ea445d4ed7ab1de2e888f7159a7fe09"
+  },
+  {
+   "path": "by_sport/volleyball/women/d2.csv",
+   "bytes": 1265631,
+   "rows": 4983,
+   "sha256": "8f0f6790693903135477ca7782f8b7f1cc244e35b92a6ddb1e226d33d61da286"
+  },
+  {
+   "path": "by_sport/volleyball/women/d3.csv",
+   "bytes": 1843461,
+   "rows": 7336,
+   "sha256": "eb59e9b3352406a7de3d8ea5e57da1c9c608fb39134bb41943a12e12c6b08090"
+  },
+  {
+   "path": "by_sport/water_polo/CODEBOOK.md",
+   "bytes": 3039,
+   "sha256": "9b015ef6b4d6396c4a311488f093b59bc010e0be39c1bf6375fe9dd996111d16"
+  },
+  {
+   "path": "by_sport/water_polo/all.csv",
+   "bytes": 574985,
+   "rows": 2338,
+   "sha256": "5c282b9b23fa09dfe0dc2bcb0ff057b6bba93dec744dbbfd32543c59e45cebb0"
+  },
+  {
+   "path": "by_sport/water_polo/all.parquet",
+   "bytes": 134613,
+   "rows": 2338,
+   "sha256": "94a6232bbb5e2f9c2a0cc0297d01d0133df1e928b37843ceeddf7980aa752c7b"
+  },
+  {
+   "path": "by_sport/water_polo/men/all.csv",
+   "bytes": 275143,
+   "rows": 1126,
+   "sha256": "643b0d80cc2e3c96c245d98de684e79cb24f2c87300a1e787fb4a32486ca1ae5"
+  },
+  {
+   "path": "by_sport/water_polo/men/d1.csv",
+   "bytes": 154765,
+   "rows": 659,
+   "sha256": "1deab996c2801f24e87bc969a46e53811c3f2cd5d2809e66ea6d0344e842920b"
+  },
+  {
+   "path": "by_sport/water_polo/men/d2.csv",
+   "bytes": 38553,
+   "rows": 155,
+   "sha256": "fdbde554562f05edc24717bf05539103cc5bfdb1d61e75f25900efe91bfbfc2b"
+  },
+  {
+   "path": "by_sport/water_polo/men/d3.csv",
+   "bytes": 82317,
+   "rows": 312,
+   "sha256": "1d027b973d071d01e8285989861bcc9adf836ac447bae1bcca282b4d069ca359"
+  },
+  {
+   "path": "by_sport/water_polo/stats.csv",
+   "bytes": 93605,
+   "rows": 1619,
+   "sha256": "85e642788252b7db5cab46fe15e431d545249cc180672b3c48c4776fbfa9bdee"
+  },
+  {
+   "path": "by_sport/water_polo/stats.parquet",
+   "bytes": 72897,
+   "rows": 1619,
+   "sha256": "7223eed15e731ec8b11d63ab061e40609e7bbcbad735cda8c1ddab5342de5047"
+  },
+  {
+   "path": "by_sport/water_polo/women/all.csv",
+   "bytes": 300088,
+   "rows": 1212,
+   "sha256": "8331c08ceca25f49008ff893baa3831b775a257c7d784cdfd95c26b7e6f6a1a8"
+  },
+  {
+   "path": "by_sport/water_polo/women/d1.csv",
+   "bytes": 189562,
+   "rows": 787,
+   "sha256": "1205cb2d4b2f1ee8f475664280d57002c1734778ac73b19b8077db43cd8ced2a"
+  },
+  {
+   "path": "by_sport/water_polo/women/d2.csv",
+   "bytes": 39938,
+   "rows": 160,
+   "sha256": "e2617a2dbbe89397a290caabedd13c36762214a7c1dc0a3245f5adfbaf558df9"
+  },
+  {
+   "path": "by_sport/water_polo/women/d3.csv",
+   "bytes": 71080,
+   "rows": 265,
+   "sha256": "55b2249c58add63057f6a0c430c008cf94998a2a746d88f6962621c07775a6bf"
+  },
+  {
+   "path": "by_sport/wrestling/CODEBOOK.md",
+   "bytes": 1796,
+   "sha256": "66e0601b7b077212832afac19ae7616e60eab3aaba68e9e59aa3828276763a62"
+  },
+  {
+   "path": "by_sport/wrestling/all.csv",
+   "bytes": 2544762,
+   "rows": 10726,
+   "sha256": "bda3b48f15f692e357c031940b4b713dc5fe5dbfc630c21ea07cd72209d8a1c4"
+  },
+  {
+   "path": "by_sport/wrestling/all.parquet",
+   "bytes": 555801,
+   "rows": 10726,
+   "sha256": "d43ec46b02b2fead5c7248ba44c5352b04ddf64d85294effd8985b9cc7b5a728"
+  },
+  {
+   "path": "by_sport/wrestling/men/all.csv",
+   "bytes": 2063954,
+   "rows": 8767,
+   "sha256": "1a021bf9635c67220e5353bb5444954284b4f8ab796302dc7e00ae1b2a2aa407"
+  },
+  {
+   "path": "by_sport/wrestling/men/d1.csv",
+   "bytes": 563805,
+   "rows": 2512,
+   "sha256": "fe7583096a4ada78a80536646e5457d292f5d6b0d9bef8d4ac928da37ba4fb6c"
+  },
+  {
+   "path": "by_sport/wrestling/men/d2.csv",
+   "bytes": 588121,
+   "rows": 2442,
+   "sha256": "28f8d577c92b2ae3ba92087a0246a726d259f7bf84ca9b0a939a8fc31c440903"
+  },
+  {
+   "path": "by_sport/wrestling/men/d3.csv",
+   "bytes": 912520,
+   "rows": 3813,
+   "sha256": "5b9f2c9bd4696788701e3084ee19fc424a4d26ecb7d96a59dfe7883e3b6904d4"
+  },
+  {
+   "path": "by_sport/wrestling/women/all.csv",
+   "bytes": 481054,
+   "rows": 1959,
+   "sha256": "838a82d31c7a98a00cd1da57fe32f894561e9591e14e7e989fa37ac2af0c1ec5"
+  },
+  {
+   "path": "by_sport/wrestling/women/d1.csv",
+   "bytes": 37483,
+   "rows": 158,
+   "sha256": "1e26fb8a380227949a0d2af5188555966db1328353c3393ebee9a65624e63748"
+  },
+  {
+   "path": "by_sport/wrestling/women/d2.csv",
+   "bytes": 192464,
+   "rows": 778,
+   "sha256": "20f74e931246d4e4aeb9953ad18fc8a8aaab8d0173b649030945da4be0836319"
+  },
+  {
+   "path": "by_sport/wrestling/women/d3.csv",
+   "bytes": 251599,
+   "rows": 1023,
+   "sha256": "ef537ef37b3bbdd3b5fb04a6ca420054fd42c209dc28f46462eb17a58ec2a5b1"
+  },
+  {
+   "path": "data/CODEBOOK.md",
+   "bytes": 14445,
+   "sha256": "f9f9e2f0f16e050c6f3fc05ba212991510ef5839898573d49dccc76fca941664"
+  },
+  {
+   "path": "data/ncaa_all_sports_rosters_2025-26_enriched.csv",
+   "bytes": 123267589,
+   "rows": 513449,
+   "sha256": "19d284f99ee1417581db5228e8212b3ef2bd8b68da862aa93526a4d17e0bc187"
+  },
+  {
+   "path": "data/ncaa_all_sports_rosters_2025-26_enriched.parquet",
+   "bytes": 20460477,
+   "rows": 513449,
+   "sha256": "0b8f0b462803bac1152983901df5d35c9e1948f5ed4b0978e0becf5538067fda"
+  },
+  {
+   "path": "data/ncaa_athlete_bio_2025-26.csv",
+   "bytes": 16305306,
+   "rows": 377844,
+   "sha256": "939358842d63b3f5eb36445925d733e758440c6152034785d73f15e0ac82e9b7"
+  },
+  {
+   "path": "data/ncaa_athlete_bio_2025-26.parquet",
+   "bytes": 7190538,
+   "rows": 377844,
+   "sha256": "cf50c4e1d37e49e5e7849aaa70bbb1fcc5d3613e41050a7dc5392ca97c724d44"
+  },
+  {
+   "path": "metadata.json",
+   "bytes": 2342,
+   "sha256": "dc62f3bc05549aba94d09cd3194d2dabdf4e47c2136f3a1282c8012393204abd"
+  },
+  {
+   "path": "samples/README.md",
+   "bytes": 5634,
+   "sha256": "25b377d3d7cd4483bd7f6a4e8bb0c5b9e1ba3282a33ad08f331687601d6984c0"
+  },
+  {
+   "path": "samples/changes_v2.1.3_by_list.csv",
+   "bytes": 339563,
+   "rows": 3646,
+   "sha256": "a29fce5b0c766c22a3d02fc6edc212bc8f3608552494500a56b4a5f57b82591a"
+  },
+  {
+   "path": "samples/data_dictionary.csv",
+   "bytes": 3092,
+   "rows": 28,
+   "sha256": "1d666f1a8b7c1b6cb6a12b3ba989572f2cb295bb65c850ddb24e61ed7a41074c"
+  },
+  {
+   "path": "samples/lists_without_season.csv",
+   "bytes": 268970,
+   "rows": 2427,
+   "sha256": "2b75d39aa08ef2bf38f3df2ab37b0853aa69952f19feba50e82330319c3cd2b7"
+  },
+  {
+   "path": "samples/ncaa_rosters_sample_10000.csv",
+   "bytes": 2387074,
+   "rows": 9950,
+   "sha256": "b6d945bb2ede30f2447c0fdd990cf25438eabe003e04c538ba52104fad4a9f87"
+  },
+  {
+   "path": "samples/school_sport_summary.csv",
+   "bytes": 1258274,
+   "rows": 19595,
+   "sha256": "b2495d848512447234c4b102c1b73c5083366f787f7c0690a02b4289ed23b61d"
+  },
+  {
+   "path": "samples/sport_summary.csv",
+   "bytes": 2345,
+   "rows": 28,
+   "sha256": "6a5be2283ab6d5f3b0593178cf2506593b5b06c59ee4bdc0161b30b5ae0bb20d"
+  }
+ ]
+}

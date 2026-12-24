@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "NCAA All Sports Rosters 2025-26: An Individual-Level Dataset Across All Divisions"
+authors:
+  - family-names: "Shah"
+    given-names: "Dharit"
+version: "2.1.3"
+date-released: "2026-12-24"
+doi: "10.57967/hf/9512"
+license: CC0-1.0
+repository: "https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26"
+url: "https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26"
+abstract: >-
+  Individual-level roster records for 28 NCAA sports
+  across Divisions I, II, and III for the 2025-26 athletic year:
+  513,449 named athlete rows from 1,086 schools, with school-published bio
+  fields (name, height, weight, major, previous school, hometown, high school)
+  and per-sport season-stats sidecar files for 10 sports. Compiled from
+  official school athletics-site rosters. CC0 1.0; citation requested.
+keywords:
+  - NCAA
+  - college athletics
+  - rosters
+  - student-athletes
+  - sports analytics
+  - higher education

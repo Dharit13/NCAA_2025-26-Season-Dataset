@@ -1,0 +1,29 @@
+file,column,description,pct_known_in_file,pct_of_all_athletes
+combined,athlete_id,"Stable surrogate key, sport-prefixed; globally unique; joins to per-sport stats files.",100.0,100.0
+combined,first_name,First/given name as school-published (public in v2.1). Empty where the school gives only the last name.,99.5,99.5
+combined,last_name,Last/family name as school-published.,100.0,100.0
+combined,sport,"Sport registry key (basketball, track_indoor, ...). Indoor/outdoor track share source rows by design.",100.0,100.0
+combined,athletic_year,"2025-26, or unknown for a list whose season is not confirmed. Filter on this column.",100.0,100.0
+combined,season,"Season label (2025 fall, 2026 spring, 2025-26 winter/full-year), or unknown for a list whose season is not confirmed.",100.0,100.0
+combined,division,D1 / D2 / D3 from the NCAA's sponsor lists. One team differs: Augustana (South Dakota) men's ice hockey is D1.,100.0,100.0
+combined,gender,Women / Men (team competition gender).,100.0,100.0
+combined,conference,The school's main conference in 2025-26. The team can play in another league.,100.0,100.0
+combined,school,Institution name (roster short name).,100.0,100.0
+combined,position_raw,Position / event / weight-class as listed; semantics vary by sport. Some rows start with a height.,81.5,81.5
+combined,position_group,"Sport-specific standardized position grouping. UNK where no position is listed, except in eight sports where such a row has the group of the whole sport.",100.0,100.0
+combined,class_year_raw,"Class as listed (Fr., R-So., Gr.).",99.1,99.1
+combined,class_standing,Standardized class: Fr / So / Jr / Sr / Gr / UNK. UNK also where the page gives a graduation year.,100.0,100.0
+combined,hometown_raw,Hometown as listed on the roster.,97.9,97.9
+combined,hometown_city,Parsed city.,97.9,97.9
+combined,hometown_state,"US state/territory, USPS 2-letter incl. PR/VI/GU/AS/MP. Taken from a gazetteer where the page gives only a city.",89.8,89.8
+combined,origin,"domestic / international / unknown — roster-listed origin, NOT citizenship.",100.0,100.0
+combined,high_school,High school / prep / academy as listed (institution-published free text).,92.6,92.6
+combined,high_school_is_academy,"Old text match, mostly for Academy and Prep in high_school (0/1). Not a type of school.",99.8,99.8
+combined,source_url,Roster page / API endpoint the row came from.,100.0,100.0
+bio_sidecar,athlete_id,"Stable surrogate key, sport-prefixed; globally unique; joins to per-sport stats files.",100.0,73.6
+bio_sidecar,major,Academic major as listed on roster/bio page; publication varies by school.,42.4,31.2
+bio_sidecar,previous_school,"Previous school as listed — source-labeled (college, junior club, or HS depending on school).",26.7,19.7
+bio_sidecar,height_raw,"Height as published (e.g. 6-2, 5'11"").",85.4,62.9
+bio_sidecar,height_in,Parsed height in inches.,85.4,62.8
+bio_sidecar,weight_raw,Weight as published. In wrestling it is almost always the weight class.,41.2,30.3
+bio_sidecar,weight_lbs,Parsed weight in pounds. In wrestling it is almost always the weight class.,41.1,30.3

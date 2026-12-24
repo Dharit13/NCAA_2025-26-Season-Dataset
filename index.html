@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCAA All-Sports Rosters 2025-26</title>
+<meta name="description" content="513,449 roster records of NCAA college athletes, 28 sports x 3 divisions x both genders, 2025-26. Named + enriched (height, weight, major, previous school, season stats). CC0. DOI 10.57967/hf/9512.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "name": "NCAA All-Sports Rosters 2025-26 (28 sports)",
+  "alternateName": "NCAA College Athlete Rosters 2025-26",
+  "description": "Individual-level roster data for 28 NCAA sports (all but rifle and women's flag football), all three divisions (D1/D2/D3), both genders, athletic year 2025-26 — the first year under the House v. NCAA settlement. 513,449 roster records, one per athlete and sport, across 1,086 schools. That is 93.2% as many as the NCAA counts in these sports. Named (v2.1.0): first/last name, height, weight, academic major, and previous school as published by each school, plus per-sport season-stats sidecar files for 10 sports (205,689 athletes). The facts about athletes were collected from official college athletics websites. A research-only tier (BISG race, income/SES, tract, and mobility joins) is never distributed.",
+  "url": "https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26",
+  "sameAs": [
+    "https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26",
+    "https://www.kaggle.com/datasets/shahdha/ncaa-all-sports-rosters-2025-26"
+  ],
+  "identifier": [
+    "https://doi.org/10.57967/hf/9512",
+    "10.57967/hf/9512"
+  ],
+  "keywords": [
+    "NCAA",
+    "college athletics",
+    "sports rosters",
+    "student athletes",
+    "participation",
+    "height",
+    "weight",
+    "transfers",
+    "majors",
+    "sports statistics",
+    "social science",
+    "demographics",
+    "United States",
+    "education"
+  ],
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "isAccessibleForFree": true,
+  "version": "2.1.3",
+  "datePublished": "2026-07-08",
+  "dateModified": "2026-12-24",
+  "creator": {
+    "@type": "Person",
+    "name": "Dharit Shah"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Hugging Face"
+  },
+  "temporalCoverage": "2025-08-01/2026-06-30",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States"
+  },
+  "measurementTechnique": "Automated collection of publicly published team roster, bio, and statistics pages from official college athletics websites; fields parsed/normalized; teams compared with NCAA sponsor lists, for 2025-26 in 17 sports and for 2026-27 in 11; about 3,000 values compared with the schools' pages in August 2026.",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "athlete_id",
+      "description": "Stable surrogate key, sport-prefixed; joins roster rows to per-sport stats sidecars."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "first_name",
+      "description": "First/given name as school-published (public since v2.1.0). Empty where the school gives only the last name."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "last_name",
+      "description": "Last/family name as school-published."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "major",
+      "description": "Academic major as listed on roster/bio page (31.2%; publication varies by school)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "previous_school",
+      "description": "Previous school as listed — source-labeled (college, junior club, or HS depending on school)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "height_raw",
+      "description": "Height exactly as published (e.g. 6-2)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "height_in",
+      "description": "Parsed height in inches (62.8%)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "weight_raw",
+      "description": "Weight exactly as published."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "weight_lbs",
+      "description": "Parsed weight in pounds (30.3%; almost no women have one, and in wrestling it is almost always the weight class)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "sport",
+      "description": "Sport registry key (basketball, track_indoor, ...)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "athletic_year",
+      "description": "2025-26, or unknown where the list's season is not confirmed."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "season",
+      "description": "Season label (fall 2025 / winter / spring 2026), or unknown."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "division",
+      "description": "D1 / D2 / D3 from the NCAA's sponsor lists."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "gender",
+      "description": "Women / Men (team competition gender)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "conference",
+      "description": "The school's main conference in 2025-26. The team can play in another league."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "school",
+      "description": "Institution name (roster short name)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "position_raw",
+      "description": "Position / event / weight-class as listed. Some rows have a height instead."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "position_group",
+      "description": "Standardized position grouping. In eight sports a row without a position has the group of the whole sport."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "class_year_raw",
+      "description": "Class as listed (Fr., R-So., Gr.)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "class_standing",
+      "description": "Standardized class: Fr/So/Jr/Sr/Gr/UNK."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "hometown_raw",
+      "description": "Hometown as listed on the roster."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "hometown_city",
+      "description": "Parsed city (97.9%)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "hometown_state",
+      "description": "US state/territory, USPS 2-letter (incl. PR/VI/GU/AS/MP). Taken from a gazetteer where the page gives only a city."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "origin",
+      "description": "domestic / international / unknown."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "high_school",
+      "description": "High school / prep / academy as listed (92.6%)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "high_school_is_academy",
+      "description": "Old text match, mostly for Academy and Prep in high_school (0/1). Not a type of school."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "source_url",
+      "description": "Roster page / API endpoint the row came from."
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/parquet",
+      "contentUrl": "https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26/resolve/main/data/ncaa_all_sports_rosters_2025-26_enriched.parquet",
+      "name": "Roster file, named (513,449 rows x 21 columns, Parquet; v2.1.1 splits bio fields into a sidecar)"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/parquet",
+      "contentUrl": "https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26/resolve/main/data/ncaa_athlete_bio_2025-26.parquet",
+      "name": "Bio sidecar (377,844 rows x 7 columns: athlete_id + major, previous school, height, weight)"
+    }
+  ],
+  "citation": "https://doi.org/10.57967/hf/9512",
+  "includedInDataCatalog": [
+    {
+      "@type": "DataCatalog",
+      "name": "Hugging Face Datasets",
+      "url": "https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26"
+    },
+    {
+      "@type": "DataCatalog",
+      "name": "Kaggle Datasets",
+      "url": "https://www.kaggle.com/datasets/shahdha/ncaa-all-sports-rosters-2025-26"
+    }
+  ]
+}
+</script>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;max-width:820px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1a1a1a}
+h1{font-size:1.7em;margin-bottom:.1em} .sub{color:#555;font-size:1.05em;margin-top:0}
+a{color:#2b6cb0} code{background:#f2f2f2;padding:1px 5px;border-radius:3px}
+.badges a{display:inline-block;margin:4px 8px 4px 0;padding:5px 12px;background:#2b6cb0;color:#fff;border-radius:5px;text-decoration:none;font-size:.9em}
+table{border-collapse:collapse;width:100%;margin:1em 0} td,th{border:1px solid #ddd;padding:6px 10px;text-align:left;font-size:.92em}
+</style>
+</head>
+<body>
+<h1>NCAA All-Sports Rosters 2025-26</h1>
+<p class="sub">513,449 roster records, one per athlete and sport · 28 NCAA sports · 3 divisions · both genders · named + enriched · the House v. NCAA "year zero"</p>
+
+<div class="badges">
+<a href="https://huggingface.co/datasets/dharits3/ncaa-college-athlete-rosters-2025-26">Hugging Face (DOI)</a>
+<a href="https://www.kaggle.com/datasets/shahdha/ncaa-all-sports-rosters-2025-26">Kaggle</a>
+<a href="https://doi.org/10.57967/hf/9512">DOI: 10.57967/hf/9512</a>
+</div>
+
+<p>Individual-level roster data for 28 NCAA sports (all but rifle and women's flag football), all three
+divisions (D1/D2/D3), both genders, athletic year 2025-26 — the first year under the House v.
+NCAA settlement (roster limits, revenue sharing, NIL). It has <b>93.2%</b> as many
+athletes as the NCAA counts in these sports. <b>Named and enriched (v2.1.0)</b>: first/last name, height,
+weight, academic major, and previous school as published by each school, plus per-sport
+season-stats sidecar files for 10 sports (205,689 athletes). The facts about
+athletes come from the schools' athletics websites. In the 17 sports that could be compared with a 2025-26
+NCAA sponsor list (74 of 131 sport, gender and division groups), 6,323 of the 6,578 teams listed have a
+roster here (96.1%).</p>
+
+<p>v2.1.3 corrects v2.1.2, which had the 2026-27 team on at least 482 lists. The season of 266 rows on
+24 lists is <code>unknown</code>.</p>
+
+<h2>Access</h2>
+<table>
+<tr><th>Tier</th><th>Contents</th><th>Where</th></tr>
+<tr><td>Public (named)</td><td>21-column roster file (identity, team, hometown, high school) + bio sidecar (major, previous school, height, weight) + per-sport season-stats sidecars — all joined on <code>athlete_id</code></td><td>Hugging Face · Kaggle</td></tr>
+<tr><td>Research (never distributed)</td><td>BISG race predictions, home-community income/SES, census tract, and mobility joins — research-only</td><td>Not distributed on any platform</td></tr>
+</table>
+
+<h2>Research by the author</h2>
+<table>
+<tr><th>Output</th><th>What it covers</th><th>Links</th></tr>
+<tr><td><i>The Beautiful Game's Class Ceiling</i> — SocArXiv preprint (2026)</td><td>Hometown income, selective colleges and international players in NCAA soccer.</td><td><a href="https://doi.org/10.31235/osf.io/9x4kg_v2">DOI</a> · <a href="https://osf.io/mu3wt/">replication</a></td></tr>
+<tr><td><i>Who Reaches the NBA Draft?</i> — SocArXiv preprint (2026)</td><td>Colleges and high schools of NBA draft picks, 2016 to 2026. It uses a separate panel of draft picks.</td><td><a href="https://doi.org/10.31235/osf.io/exarh_v2">DOI</a> · <a href="https://osf.io/yud8x/">replication</a></td></tr>
+<tr><td>Starter notebook (v2.1.0) — Kaggle</td><td>Load, two-file stats join, coverage heatmap, heights, the weight-publication convention, pathways, and a manifest reproducibility check.</td><td><a href="https://www.kaggle.com/code/shahdha/ncaa-rosters-starter">notebook</a></td></tr>
+<tr><td>All-sports analysis — Kaggle notebook</td><td>Headline findings: sport/division/gender structure, international shares, state production, class pyramid.</td><td><a href="https://www.kaggle.com/code/shahdha/ncaa-all-sports-analysis">notebook</a></td></tr>
+</table>
+
+<h2>Citation</h2>
+<p>Shah, Dharit (2026). <i>NCAA All Sports Rosters 2025-26: An Individual-Level Dataset Across All
+Divisions</i> (Version 2.1.3) [Data set]. Hugging Face.
+<a href="https://doi.org/10.57967/hf/9512">https://doi.org/10.57967/hf/9512</a></p>
+
+
+<h2>Changelog</h2>
+<ul>
+<li><b>v2.1.3 (2026-12-24)</b>: errors corrected. 810 lists replaced, at least 482 of which had the 2026-27 team, 806 wrong or repeated rows removed, the season marked <code>unknown</code> for 266 rows, and <code>origin</code> corrected on 3,464 rows. <b>513,449</b> roster records · <b>1,086</b> schools.</li>
+<li><b>v2.1.2 (2026-12-22)</b>: 67 rows removed because their text suggests the listings were not for student-athletes. No other row changed.</li>
+<li><b>v2.1.1 (2026-08-14)</b> — Bio-sidecar split: the six sparse bio columns moved from the roster file into <code>data/ncaa_athlete_bio_2025-26</code> (373,817 rows; join on <code>athlete_id</code>). No data values changed; roster file now 21 columns.</li>
+<li><b>v2.1.0 (2026-08-14)</b> — Named + enriched release: first/last name public; height, weight, major, previous school added (8 new columns, 27 total); per-sport season-stats sidecars for 10 sports (205,132 athletes). 1,041 junk rows removed (dual-render duplicates + header artifacts) and 1,972 defective names repaired, every change ledgered. <b>513,655</b> athletes · <b>1,087</b> schools.</li>
+<li><b>v2.0.5 (2026-08-06)</b> — False-international origin fix: 6,969 US athletes at city-only-style rosters corrected from international to domestic (gazetteer-resolved states, sample web-verified). <b>514,696</b> athletes · schema unchanged.</li>
+<li><b>v2.0.4 (2026-07-18)</b> — US territory origin/state fix (150 rows: AS/GU/VI/MP/PR → domestic + USPS); CODEBOOK conference coverage corrected to 100%. <b>514,696</b> athletes · schema unchanged.</li>
+<li><b>v2.0.3 (2026-07-14 / data tip 2026-07-17)</b> — School-scope audit: removed Shawnee State (NAIA, 172) and JWU Charlotte (provisional NCAA member, 217; see the release notes); conference corrections; high-school field recovery. <b>514,696</b> athletes · <b>1,087</b> schools. Schema unchanged.</li>
+<li><b>v2.0.2 (2026-07-14)</b> — Normalized six abbreviated conference labels to canonical names (515,085 athletes; no row changes).</li>
+<li><b>v2.0.1 (2026-07-13)</b> — Conference/division labels corrected for 2025-26 vintage; removed 308 Louisiana Christian (NAIA) contamination rows. 515,085 athletes.</li>
+<li><b>v2.0 (2026-07-08)</b> — Initial public release with DOI 10.57967/hf/9512 (515,393 athletes, de-identified).</li>
+</ul>
+<h2>License</h2>
+<p>CC0-1.0 (public domain). Roster facts are not copyrightable (<i>Feist v. Rural</i>). CC0 covers
+the database compilation only — it grants no name/image/likeness or publicity rights. Please do
+not attempt individual-level inference of sensitive attributes. Per-record removal honored on
+request: dharits3@gmail.com.</p>
+</body>
+</html>
